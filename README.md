@@ -49,4 +49,12 @@ This assignments are intended to assess a student's individual understanding of 
 
 | Project Name                   | Problem Statement                                                                                          | Why It Stands Out                                                                                                                                   |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Smart Health Monitoring System | Community health workers lack an efficient way to collect, manage, and monitor patient health information. | Integrates real-time health monitoring, automated reporting, and offline data collection to improve healthcare delivery in underserved communities. |
+|  Numerical Computing 2 C++ Library (Group 23)
+
+| The project aims to build, from scratch, a reusable C++ numerical-computing library that implements the major course methods, including root finding, interpolation, differentiation, integration, differential-equation solving, linear systems, splines, and finite-difference boundary problems. It should provide a public C++ API, an interactive command-line application, examples, and tests.| 
+| - **Broad coverage:** Implements 15 solver or algorithm classes across 18 course methods, including Bisection, Newton-Raphson, Simpson’s Rule, Runge–Kutta, RKF45, conjugate gradients, and LU decomposition.
+- **Completely self-contained:** Uses C++17 and CMake without relying on external numerical libraries.
+- **Practical and reusable:** Provides the `numerical-computing/numcomp.hpp` interface, exposing a static `numcomp2` library that can be linked into independent programs.
+- **Well engineered:** Includes shared internal helpers, extensive per-module unit tests, 30 example executables, Doxygen API documentation, and an interactive `numcomp_app`.
+- **Academically validated:** Includes test and example reports covering accuracy, convergence, edge cases, and real-world applications.
+- **Cross-platform:** Provides CMake build and installation instructions for Windows, Linux, and macOS. | Integrates real-time health monitoring, automated reporting, and offline data collection to improve healthcare delivery in underserved communities. |
