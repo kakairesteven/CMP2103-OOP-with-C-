@@ -101,7 +101,3 @@ The following projects demonstrate outstanding applications of programming conce
 They are highlighted based on their technical implementation, creativity, practical relevance, software design, and effective application of C++ concepts.
 
 ### Project Showcase
-
-| Project Name | Problem Statement | Why It Stands Out |
-|---|---|---|
-|
