@@ -104,30 +104,4 @@ They are highlighted based on their technical implementation, creativity, practi
 
 | Project Name | Problem Statement | Why It Stands Out |
 |---|---|---|
-| **Numerical Computing 2 C++ Library (Group 23)** | The project aims to build, from scratch, a reusable C++ numerical-computing library that implements major course methods, including root finding, interpolation, differentiation, integration, differential-equation solving, linear systems, splines, and finite-difference boundary problems. It provides a reusable numerical-computing framework with a public C++ API and independently usable components. | - **Modular class organization:** Fifteen classes isolate different numerical responsibilities, making the library easier to understand and extend.<br><br>- **Strong encapsulation:** Public headers define clean interfaces while numerical implementation details remain in implementation files and internal helpers.<br><br>- **Meaningful composition:** Shared ODE, multistep, tridiagonal, and validation components are reused across multiple classes instead of being duplicated.<br><br>- **Consistent API conventions:** Related modules use predictable namespaces, method patterns, and exception types, reducing the learning curve.<br><br>- **Separation of library and application:** The numerical engine, CLI presentation, catalog, and menus are separated into distinct components.<br><br>- **Interface simplicity:** `numcomp.hpp` provides a single umbrella include, while individual headers allow selective use.<br><br>- **Reusable data-independent algorithms:** Public methods accept functions or arrays, enabling application across scientific, engineering, and financial problems.<br><br>- **Overarching namespace:** The `numcomp` namespace protects the API from global-name collisions.<br><br>- **Independent class testability:** Every module has dedicated tests and examples, allowing independent development and verification.<br><br>- **Designed for extension:** New solvers can follow the existing header, implementation, CMake, example, test, and documentation pattern. |
-| **[Project Name (Group Number)]** | [Describe the problem the project aims to solve and the proposed solution.] | [Highlight the project's unique features, technical strengths, and practical relevance.] |
-| **[Project Name (Group Number)]** | [Describe the problem the project aims to solve and the proposed solution.] | [Highlight the project's unique features, technical strengths, and practical relevance.] |
-| **[Project Name (Group Number)]** | [Describe the problem the project aims to solve and the proposed solution.] | [Highlight the project's unique features, technical strengths, and practical relevance.] |
-| **[Project Name (Group Number)]** | [Describe the problem the project aims to solve and the proposed solution.] | [Highlight the project's unique features, technical strengths, and practical relevance.] |
-
----
-
-## 7. General Expectations
-
-Students are encouraged to:
-
-- Approach programming problems analytically.
-- Write modular and reusable code.
-- Apply appropriate OOP principles when designing solutions.
-- Test programs using different inputs and edge cases.
-- Maintain proper documentation.
-- Collaborate responsibly during group activities.
-- Continuously improve their programming and software engineering skills.
-
----
-
-**Course Code:** CMP2103
-
-**Course Title:** Introduction to Object-Oriented Programming with C++
-
-**Programming Language:** C++
+|
