@@ -1,30 +1,32 @@
+
 import std;
 using namespace std;
 
-// integral
-// floating_point
-// range
-// size_t
-// is_num(T)
-
-// template<typename T, typename U>
-// concept NumericPair = (integral<T> || floating_point<T>) && (integral<U> || floating_point<U>);
-
-// predicate
-// Yes, No
-// True, False
-
+// Define a concept
 template <typename T>
-// requires NumericPair<T, U>
-T fc(T t)
+concept Element = is_arithmetic_v<T>;
+
+// Class template constrained by Element
+template <Element T>
+T fc(T t, T u)
 {
-    return t;
+    if (t > u)
+    {
+        return t;
+    }
+    else
+    {
+        return u;
+    }
 }
+
 int main()
 {
-    int r = fc(5);
-    double d = fc(6.9);
+    int result1 = fc(10, 20);
+    print("Max of 10 and 20: {}\n", result1);
 
-    print("{}\n", r);
-    print("{}", d);
+    double result2 = fc(10.5, 20.3);
+    print("Max of 10.5 and 20.3: {}\n", result2);
+
+    print("\n");
 }

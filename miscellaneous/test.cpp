@@ -1,30 +1,27 @@
 import std;
 using namespace std;
 
+int x = 10;
+
 int main()
 {
-    vector<int> x = {5, 6, 7};
-    vector<int> y = {8, 9, 10};
+    int x = 5;
 
-    for (int item : x, y)
+    for (int i = 1; i <= 4; i++)
     {
-        x.push_back(item);
-        y.push_back(item);
-        cout << item << "\n";
-        // cout << y[y.size() - 1] << "\n";
+        for (int j = 1; j <= 2; j++)
+        {
+            if (i == j)
+            {
+                x += i;
+            }
+            else
+            {
+                ::x += j;
+            }
+        }
     }
+    cout<< x << " " << ::x << '\n';
 
-    // for (int i = 0; i < x.size(); ++i)
-    // {
-    //     cout << x[i] << "\n";
-
-    //     // cout << y[i] << "\n";
-    // }
-
-    // for (int i = 0; i < y.size(); ++i)
-    // {
-    //     cout << y[i] << "\n";
-
-    //     // cout << y[i] << "\n";
-    // }
+    return 0;
 }

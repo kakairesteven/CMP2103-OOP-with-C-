@@ -1,27 +1,44 @@
 import std;
 using namespace std;
 
-class Vector
-{ // a very simplified vector of doubles
-public:
-    Vector(int s) : sz{s}, elem{new double[s]} { /* ... */ } // constructor
-    ~Vector() { delete[] elem; }                             // destructor
-    int size() const { return sz; }                          // the current size
-    double get(int n) const { return elem[n]; }              // access: read
-    void set(int n, double v) { elem[n] = v; }               // access: write
-
-    
+class Rectangle
+{
 private:
-    int sz;       // the size
-    double *elem; // a pointer to the elements
+    double width;
+    double height;
+
+public:
+    Rectangle(double w, double h);
+    double getArea();
+    double getPerimeter();
 };
+
+Rectangle::Rectangle(double w, double h)
+    : width{w}, height{h}
+{
+}
+
+double Rectangle::getArea()
+{
+    return width * height;
+}
+
+double Rectangle::getPerimeter()
+{
+    return 2 * (width + height);
+}
 
 int main()
 {
-    Vector v(5);
-    for (int i = 0; i < v.size(); ++i)
-    {
-        v.set(i, 1.1 * i);
-        cout << "v[" << i << "]==" << v.get(i) << '\n';
-    }
+    // Rectangle rect(5.0, 3.0);
+
+    // print("Area: {}\n", rect.getArea());
+    // print("Perimeter: {}\n", rect.getPerimeter());
+
+    Rectangle rectangle{5.0, 3.0};
+    // ptr *rect = &rectangle;
+    // print("Area: {}\n", rect->getArea());
+    // print("Perimeter: {}\n", rect->getPerimeter());
+    // delete rect;
+    rectangle.width = 6.0;
 }
