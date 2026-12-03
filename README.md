@@ -104,4 +104,13 @@ They are highlighted based on their technical implementation, creativity, practi
 
 | Project Name | Problem Statement | Why It Stands Out |
 |---|---|---|
-| **Numerical Computing 2 C++ Library (Group 23)** | The project aims to build, from scratch, a reusable C++ numerical-computing library that implements major course methods, including root finding, interpolation, differentiation, integration, differential-equation solving, linear systems, splines, and finite-difference boundary
+| **Numerical Computing 2 C++ Library (Group 23)** | The project aims to build, from scratch, a reusable C++ numerical-computing library that implements major course methods, including root finding, interpolation, differentiation, integration, differential-equation solving, linear systems, splines, and finite-difference boundary | Modular class organization: Fifteen classes isolate a different numerical responsibility, making the library easier to understand and extend.
+Strong encapsulation: Public headers define clean interfaces while numerical details remain in implementation files and internal helpers.
+Meaningful composition: Shared ODE, multistep, tridiagonal, and validation components are reused by several classes instead of copied across implementations.
+Consistent API conventions: Related modules use predictable namespaces, method patterns, and exception types, reducing the learning curve.
+Separation of library and application: The numerical engine, CLI presentation, catalog, and menus are separated into distinct components.
+Interface simplicity: numcomp.hpp provides one umbrella include, while individual headers permit selective use.
+Reusable data-independent algorithms: Public methods accept functions or arrays, enabling use across scientific, engineering, and financial problems.
+Overarching namespace: numcomp protects the API from global-name collisions.
+Independent class testability: Every module has dedicated tests and examples, allowing it to be developed and verified independently.
+Code designed for extension: New solvers can follow the existing header, implementation, CMake, example, test, and documentation pattern.|
