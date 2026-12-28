@@ -104,3 +104,13 @@ They are highlighted based on their technical implementation, creativity, practi
 | No | Project Name | Objective | Features |
 |---|---|---|---|
 |1.| Numerical Computing 2 - C++ Library (Group 23) | Build a reusable numerical-computing library from scratch using C++. | Root finding; interpolation and approximation; numerical differentiation; integration; ODE solvers; boundary-value problems; linear-system solvers; interactive app; 15 test programs; 30 examples; Doxygen documentation; C++17 and CMake support. |
+|2.| DataTable |  Build a modular C++17 library for storing, inspecting, transforming, formatting, and exporting small tabular datasets through a shared DataTable model. | <ul>
+  <li>Typed cells for null, boolean, integers, doubles, and strings</li>
+  <li>Row, column, and table CRUD operations</li>
+  <li>CSV parsing, validation, loading, and exporting</li>
+  <li>Stable sorting and filtering</li>
+  <li>Grouping and numeric aggregation</li>
+  <li>Console formatting with configurable alignment and styling</li>
+  <li>Optional native Qt table and live visualization viewer</li>
+  <li>CMake packaging, examples, and CTest coverage</li>
+</ul> |
