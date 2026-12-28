@@ -101,3 +101,6 @@ The following projects demonstrate outstanding applications of programming conce
 They are highlighted based on their technical implementation, creativity, practical relevance, software design, and effective application of C++ concepts.
 
 ### Project Showcase
+| Project Name | Objective | Features |
+|---|---|---|
+| Numerical Computing 2 - C++ Library (Group 23) | Build a reusable numerical-computing library from scratch using C++. | Root finding; interpolation and approximation; numerical differentiation; integration; ODE solvers; boundary-value problems; linear-system solvers; interactive app; 15 test programs; 30 examples; Doxygen documentation; C++17 and CMake support. |
